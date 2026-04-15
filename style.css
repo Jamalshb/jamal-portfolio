@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f7f9fc;
+    color: #1f2937;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .hero {
+    background: linear-gradient(135deg, #111827, #1f2937);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+    color: #d1d5db;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+  }
+  
+  .hero-buttons {
+    margin-top: 20px;
+  }
+  
+  .btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 5px;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #1d4ed8;
+  }
+  
+  .btn-outline {
+    background: transparent;
+    border: 1px solid white;
+  }
+  
+  .btn-outline:hover {
+    background: white;
+    color: #111827;
+  }
+  
+  .section {
+    padding: 60px 0;
+  }
+  
+  .section.alt {
+    background: #eef2f7;
+  }
+  
+  .section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .section p {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-top: 20px;
+  }
+  
+  .card h3 {
+    margin-bottom: 10px;
+    color: #111827;
+  }
+  
+  .project-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .project-link:hover {
+    text-decoration: underline;
+  }
+  
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .skills span {
+    background: white;
+    padding: 10px 16px;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    font-size: 0.95rem;
+  }
+  
+  .footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+  }
